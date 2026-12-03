@@ -4,7 +4,7 @@ We Discovered Endpoints + Keywords in websites.
 > [!WARNING]
 > This Tool know has been updated with new feature. 
 
-> [!NOTE]
+> [!INFO]
 > We can know Discovered  Url Endpoints.
 > Fetch keywords from source code.
 
@@ -15,7 +15,7 @@ We Discovered Endpoints + Keywords in websites.
 My Testing Website `0xmr.qzz.io`
 
 
-<img width="1199" height="512" alt="image" src="https://github.com/0xmrsecurity/Scrad/blob/main/Img/scrad.png" />
+<img width="1199" height="512" alt="image" src="https://github.com/0xmrsecurity/Scrad/blob/main/Img/Scrad%2B.png" />
 
 # Setup for Firefox
 ### 1. Open Firefox and Hit [ Control + B ] Open a Bookmark.
