@@ -4,7 +4,7 @@ We Discovered Endpoints + Keywords in websites.
 > [!WARNING]
 > This Tool know has been updated with new feature. 
 
-> [!INFO]
+> [!IMPORTANT]
 > We can know Discovered  Url Endpoints.
 > Fetch keywords from source code.
 
