@@ -5,8 +5,7 @@ We Discovered Endpoints + Keywords in websites.
 > This Tool know has been updated with new feature. 
 
 > [!IMPORTANT]
-> We can know Discovered  Url Endpoints.
-> Fetch keywords from source code.
+> We can know Discovered  Url Endpoints and Fetch keywords from source code file in live website.
 
 
 
