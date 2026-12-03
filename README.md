@@ -1,6 +1,9 @@
 # Scrad+
  
 A JavaScript bookmarklet that discovers **URL endpoints** and finds **Important keywords** in the source code of live websites.
+
+> [!TIP]
+>  Updated File [Scrad+](https://github.com/0xmrsecurity/Scrad/blob/main/Scrad%2B.js)
  
 > [!NOTE]
 > Scrad+ has been updated with new features.
